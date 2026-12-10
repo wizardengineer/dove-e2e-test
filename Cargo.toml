@@ -1,0 +1,16 @@
+[package]
+name = "minecraft-rs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bytemuck = { version = "1", features = ["derive"] }
+glam = "0.29"
+pollster = "0.4"
+wgpu = "30.0.1"
+winit = "0.30"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
