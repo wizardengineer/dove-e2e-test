@@ -1,0 +1,19 @@
+{
+  "name": "skate3-clone",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A Skate 3 style skateboarding game in the browser, built with three.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
